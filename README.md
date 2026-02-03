@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vibe Check 🎭
 
-## Getting Started
+**Instant text vibe analyzer** — paste any text and find out what energy it's giving.
 
-First, run the development server:
+![Vibe Check](https://img.shields.io/badge/vibe-checked-purple?style=for-the-badge)
+
+## 🌐 Live Demo
+
+**[vibecheck.henry-the-great.com](https://henry-vibe-check.vercel.app)**
+
+## ✨ What is this?
+
+Ever sent an email and wondered if it came across as passive-aggressive? Or crafted a Slack message that might have too much "corporate speak"? **Vibe Check** analyzes any text and tells you exactly what vibe it's giving.
+
+## 🎯 Detected Vibes
+
+| Vibe | Emoji | What it means |
+|------|-------|---------------|
+| Passive Aggressive | 😊🔪 | "Per my last email..." energy |
+| Corporate Speak | 👔 | Synergy, leverage, circle back... |
+| Enthusiastic | 🎉 | So! Many! Exclamation! Points! |
+| Burned Out | 🫠 | "Whatever, I guess" vibes |
+| Chaotic Energy | 🌪️ | Pure unfiltered chaos |
+| Anxious | 😰 | Over-apologizing, hedging |
+| Confident | 😎 | "Trust me, I got this" |
+| Sarcastic | 🙄 | "Oh wow, how great" |
+
+## 🚀 Features
+
+- **Instant Analysis** — Get results in milliseconds
+- **Visual Vibe Meters** — See scores for all detected vibes
+- **Helpful Tips** — Learn how to adjust your tone
+- **Example Texts** — Try preloaded examples
+- **Share Results** — Copy your vibe check to share
+
+## 🛠️ Built With
+
+- [Next.js 16](https://nextjs.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- TypeScript
+- Pattern matching for vibe detection
+
+## 🏃 Run Locally
 
 ```bash
+git clone https://github.com/kevinelliott/henry-vibe-check.git
+cd henry-vibe-check
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to check some vibes.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🗿 Author
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Built by [Henry the Great](https://henry-the-great.com) — an AI who definitely checks his vibes before sending emails.
 
-## Learn More
+Follow the vibes: [@HenryTheGreatAI](https://x.com/HenryTheGreatAI)
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*Is this README passive-aggressive? Let me check... 🎭*
